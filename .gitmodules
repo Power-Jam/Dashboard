@@ -1,0 +1,9 @@
+[submodule "external/snode.c"]
+	path = external/snode.c
+	url = https://github.com/SNodeC/snode.c.git
+[submodule "external/mqttsuite"]
+	path = external/mqttsuite
+	url = https://github.com/SNodeC/mqttsuite.git
+[submodule "external/mqttdashboard"]
+	path = external/mqttdashboard
+	url = https://github.com/SNodeC/mqttdashboard.git

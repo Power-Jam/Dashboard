@@ -1,0 +1,6 @@
+build/
+install/
+*.env
+!config/settings.env
+config/bridge.json
+config/live/

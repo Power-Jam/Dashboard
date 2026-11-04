@@ -1,0 +1,40 @@
+{
+  "bridges": [{
+    "name": "ttn",
+    "prefix": "ttn/",
+    "brokers": [
+      {
+        "network": {
+          "instance_name": "cloud",
+          "protocol": "in",
+          "in": { "host": "eu1.cloud.thethings.network", "port": 1883 },
+          "encryption": "legacy",
+          "transport": "stream"
+        },
+        "mqtt": {
+          "client_id": "pi-bridge-cloud-CHANGE_ME",
+          "clean_session": true,
+          "username": "APP_ID@ttn",
+          "password": "PASTE_API_KEY_HERE",
+          "loop_prevention": false
+        },
+        "topics": [{ "topic": "v3/APP_ID@ttn/devices/+/up", "qos": 0 }]
+      },
+      {
+        "network": {
+          "instance_name": "local",
+          "protocol": "in",
+          "in": { "host": "127.0.0.1", "port": 1883 },
+          "encryption": "legacy",
+          "transport": "stream"
+        },
+        "mqtt": {
+          "client_id": "pi-bridge-local-CHANGE_ME",
+          "clean_session": true,
+          "loop_prevention": false
+        },
+        "topics": []
+      }
+    ]
+  }]
+}
